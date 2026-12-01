@@ -1,4 +1,5 @@
 services:
+  dummy-service
 - amazon-ecs-agent
 - container-cron
 - fleet-client
